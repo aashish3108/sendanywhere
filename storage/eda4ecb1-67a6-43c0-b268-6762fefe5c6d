@@ -1,0 +1,20 @@
+public class Account{
+
+    long accountNumber;
+    String ifscCode;
+    double balance = 0 ;
+    String customerNmae;
+
+    public Account(long accountNumber, String ifscCode, double balance, String customerName) {
+        super();
+        this.accountNumber = accountNumber;
+        this.ifscCode = ifscCode;
+        this.balanustomerName = customerName;
+    }
+    
+}
+
+
+puclic class user{
+    public static void main(String[] args)
+} 

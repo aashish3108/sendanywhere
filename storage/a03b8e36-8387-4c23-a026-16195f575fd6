@@ -1,0 +1,68 @@
+#Create a simple shopping cart and display all items along with the total amount due.
+food_items=[]
+food_prices=0
+
+while(True):
+  food=input("Enter the product name (Enter q to exit) ")
+  if(food.lower()=="q"):
+    break
+  else:
+    price = float(input("enter the price: "))
+    food_prices=food_prices+price
+    food_items.append(food)
+
+print("----Shooping Cart-----")
+print(food_items)
+print(f"Total amount due: {food_prices}")
+
+
+
+Output:
+Enter the product name (Enter q to exit) kiwi
+enter the price: 20
+Enter the product name (Enter q to exit) mango
+enter the price: 253
+Enter the product name (Enter q to exit) apple
+enter the price: 52
+Enter the product name (Enter q to exit) q
+----Shooping Cart-----
+['kiwi', 'mango', 'apple']
+Total amount due: 325.0
+
+
+#Write a Python program to traverse a given list in reverse order.
+name = "rahul"
+
+print("Traversing using slicing: ")
+for i in name[::-1]:
+  print(i)
+
+print("\nTraversing using reversed() function: ")
+for item in reversed(name):
+  print(item)
+
+Output:
+Traversing using slicing: 
+l
+u
+h
+a
+r
+
+Traversing using reversed() function: 
+l
+u
+h
+a
+r
+
+#Write a Python program to sum all the items in a list.
+list=[12,23,45,67,54,33]
+
+total_sum= sum(list)
+print(f"The sum of the list items: {total_sum}")
+
+Output:
+The sum of the list items: 234
+
+
